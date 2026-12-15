@@ -2,7 +2,6 @@
 
 **Made by Zelvior Labs.**
 
-![License: GPL-3.0](https://img.shields.io/badge/License-GPL--3.0-blue.svg)
 ![Python](https://img.shields.io/badge/Python-3.6%2B-blue.svg)
 ![Node](https://img.shields.io/badge/Node-14%2B-green.svg)
 ![Platform](https://img.shields.io/badge/platform-web%20%26%20cli-informational)
@@ -270,4 +269,4 @@ Contributions are welcome — see [CONTRIBUTING.md](CONTRIBUTING.md). This proje
 
 ## License
 
-[GPL-3.0](LICENSE). See [LICENSE](LICENSE).
+[Zelvior-Labs-Unified-License-1.0](LICENSE). See [LICENSE](LICENSE).
